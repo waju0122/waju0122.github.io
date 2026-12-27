@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="森本和寿の研究紹介ページ。教育方法学、ライティング教育研究、カリキュラム研究、授業研究に関する研究テーマや著書・論文業績を紹介しています。">
+  <title>森本 和寿 | Kazuhisa Morimoto — 研究紹介</title>
+  <style>
+    :root {
+      --navy-900: #0f2540;
+      --navy-800: #1b365d;
+      --navy-700: #274c77;
+      --navy-100: #eef3f8;
+      --navy-50: #f6f8fb;
+      --text-main: #1f2937;
+      --text-muted: #526071;
+      --border: #dde4ec;
+      --bg-page: #ffffff;
+      --max-width: 880px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-page);
+      line-height: 1.8;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--navy-700);
+      text-decoration: none;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--navy-900);
+      text-decoration: underline;
+    }
+
+    /* Navigation */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      font-weight: 700;
+      color: var(--navy-900);
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+    }
+
+    .nav-brand:hover {
+      text-decoration: none;
+      color: var(--navy-700);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1.15rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.875rem;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-weight: 500;
+      padding: 0.2rem 0;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy-900);
+      text-decoration: none;
+      border-bottom: 2px solid var(--navy-800);
+    }
+
+    /* Hero / Header */
+    .hero {
+      background: linear-gradient(180deg, var(--navy-50) 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 3.5rem 1.25rem 2.75rem;
+    }
+
+    .hero-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy-700);
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-name-ja {
+      margin: 0;
+      font-size: clamp(1.85rem, 4vw, 2.4rem);
+      font-weight: 700;
+      color: var(--navy-900);
+      letter-spacing: 0.06em;
+      line-height: 1.3;
+    }
+
+    .hero-name-en {
+      margin: 0.2rem 0 1.25rem;
+      font-size: 1.05rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0 0 1.5rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .tag-list li {
+      background-color: var(--navy-100);
+      color: var(--navy-800);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 0.28rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid #d5e1ee;
+    }
+
+    .hero-bio {
+      margin: 0;
+      max-width: 760px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+    }
+
+    /* Main Container & Sections */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1rem 1.25rem 4rem;
+    }
+
+    section {
+      padding: 2.5rem 0 0.5rem;
+      scroll-margin-top: 4rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      border-bottom: 2px solid var(--navy-800);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      letter-spacing: 0.03em;
+    }
+
+    .section-header .en-sub {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    /* Research Theme Grid */
+    .theme-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .theme-card {
+      background: var(--bg-page);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy-800);
+      border-radius: 6px;
+      padding: 1.25rem 1.35rem;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .theme-card:hover {
+      box-shadow: 0 6px 18px rgba(15, 37, 64, 0.06);
+      transform: translateY(-1px);
+    }
+
+    .theme-card h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.03rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      line-height: 1.45;
+    }
+
+    .theme-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    /* Publications */
+    .callout-box {
+      background-color: var(--navy-50);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy-800);
+      border-radius: 6px;
+      padding: 1.25rem 1.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .callout-box p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--text-main);
+      flex: 1 1 260px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: var(--navy-800);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 1.15rem;
+      border-radius: 5px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-900);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .pub-subhead {
+      margin: 1.75rem 0 0.6rem;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      padding-left: 0.65rem;
+      border-left: 3px solid var(--navy-700);
+    }
+
+    .pub-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .pub-item {
+      padding: 0.9rem 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+    }
+
+    .pub-item:last-child {
+      border-bottom: none;
+    }
+
+    .pub-item.is-hidden {
+      display: none;
+    }
+
+    .pub-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .pub-year {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-800);
+      background-color: var(--navy-100);
+      padding: 0.1rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .pub-referee {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #355070;
+      border: 1px solid #c5d4e6;
+      padding: 0.08rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .pub-title {
+      font-weight: 600;
+      color: var(--navy-900);
+      margin: 0 0 0.2rem;
+      line-height: 1.55;
+    }
+
+    .pub-citation {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .pub-toggle-wrap {
+      margin-top: 1.15rem;
+      text-align: center;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background-color: #ffffff;
+      color: var(--navy-800);
+      border: 1px solid var(--navy-700);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.5rem 1.25rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background-color: var(--navy-50);
+      color: var(--navy-900);
+    }
+
+    /* Societies & Links */
+    .simple-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.65rem 1.5rem;
+    }
+
+    .simple-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.96rem;
+    }
+
+    .simple-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.72em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--navy-700);
+    }
+
+    .link-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .link-card {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem 1.2rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background-color: #ffffff;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .link-card:hover {
+      border-color: var(--navy-700);
+      background-color: var(--navy-50);
+      text-decoration: none;
+    }
+
+    .link-card-title {
+      font-weight: 700;
+      color: var(--navy-900);
+      font-size: 0.98rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .link-card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-box {
+      background-color: var(--navy-50);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1.35rem 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-box p {
+      margin: 0 0 0.75rem;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .tel-display {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-color: #ffffff;
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.7rem;
+      border-radius: 4px;
+      color: var(--navy-900);
+      font-size: 0.96rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .tel-note {
+      margin-left: 0.45rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      background-color: var(--navy-50);
+      padding: 1.75rem 1.25rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 2.25rem 1rem 2rem;
+      }
+      .nav-inner {
+        padding: 0.65rem 1rem;
+      }
+      main {
+        padding: 0.5rem 1rem 3rem;
+      }
+      .footer-inner {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- 上部ナビゲーション -->
+  <nav class="site-nav" aria-label="ページ内メニュー">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">Kazuhisa Morimoto</a>
+      <ul class="nav-links">
+        <li><a href="#profile">プロフィール</a></li>
+        <li><a href="#research">研究テーマ</a></li>
+        <li><a href="#publications">主な業績</a></li>
+        <li><a href="#societies">所属学会</a></li>
+        <li><a href="#links">リンク</a></li>
+        <li><a href="#contact">連絡先</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 氏名・プロフィール -->
+  <header class="hero" id="profile">
+    <div class="hero-inner">
+      <span class="hero-kicker">Academic Profile</span>
+      <h1 class="hero-name-ja">森本 和寿</h1>
+      <p class="hero-name-en">Kazuhisa Morimoto</p>
+
+      <ul class="tag-list" aria-label="研究キーワード">
+        <li>教育方法学</li>
+        <li>ライティング教育研究</li>
+        <li>カリキュラム研究</li>
+        <li>授業研究</li>
+      </ul>
+
+      <p class="hero-bio">
+        教育方法学、とくに書くことの研究を専門として、教育研究と教員養成に取り組んでいます。うまく書くことよりも、その人らしく書くことに関心があります。その他、学校現場との協働による授業やカリキュラムの開発等を通して、教育実践のあり方についても探究しています。
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 主な研究テーマ -->
+    <section id="research">
+      <div class="section-header">
+        <h2>主な研究テーマ</h2>
+        <span class="en-sub">Research Interests</span>
+      </div>
+
+      <div class="theme-grid">
+        <article class="theme-card">
+          <h3>ライティング教育研究</h3>
+          <p>
+            「うまく書くこと」にとどまらず、「その人らしく書くこと」の意義に着目し、アメリカ合衆国における表現主義的ライティング教育の理論と実践、および修辞学・作文教育の歴史的展開を探究しています。高等教育における表現と省察や、ライティング評価のあり方についても検討を進めています。
+          </p>
+        </article>
+
+        <article class="theme-card">
+          <h3>カリキュラム・授業研究</h3>
+          <p>
+            学校現場の教師との協働による授業分析や実践記録の省察を手がかりに、教師の「問い」の変容過程や子どもの学びの論理を探究しています。また、個人と学問・生活をつなぐカリキュラム構造や、自己評価能力を育む「振り返り」・パフォーマンス評価のあり方について研究しています。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 主な業績（著書・論文） -->
+    <section id="publications">
+      <div class="section-header">
+        <h2>主な業績</h2>
+        <span class="en-sub">Publications</span>
+      </div>
+
+      <div class="callout-box">
+        <p>
+          学会発表・社会貢献活動・研究課題などを含む最新の研究業績一覧は、<strong>researchmap</strong> にて公開しています。
+        </p>
+        <a href="https://researchmap.jp/waju0122" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          researchmap を見る &#8599;
+        </a>
+      </div>
+
+      <h3 class="pub-subhead">論文</h3>
+      <ul class="pub-list" id="pub-list">
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2025年3月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">現代伝統修辞学というパラダイム：米国における作文論理の形成とその問題</p>
+          <p class="pub-citation">森本和寿『教育方法学研究』50、pp. 85–96</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2025年2月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">授業研究における教師の「問い」の変容過程：実践記録に基づく省察の分析</p>
+          <p class="pub-citation">森本和寿・池住祐亮・石光政徳・大貫翔貴・澤田崇明・末廣彩華・中渉・萩谷桃子・光田匠『大阪教育大学紀要 総合教育科学』73、pp. 249–269</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2024年3月</span>
+            <span class="pub-referee">博士論文</span>
+          </div>
+          <p class="pub-title">アメリカ合衆国における表現的ライティング教育の理論と実践：個人と学問をつなぐカリキュラム構造の探究</p>
+          <p class="pub-citation">森本和寿、京都大学大学院教育学研究科博士論文</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2024年2月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">児童の自己評価能力を育てる「振り返り」指導：「なぐり書きする自己」から「開かれた自己評価」主体へ</p>
+          <p class="pub-citation">森本和寿・池住祐亮『大阪教育大学紀要（総合教育科学）』72、pp. 369–387</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2024年2月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">「ダイバーシティ大阪」実現のために学部段階で身につけたい資質・能力：大阪教育大学フラッグシップ構想が目指すもの</p>
+          <p class="pub-citation">高橋登・齋藤直子・佐久間敦史・今枝史雄・平賀健太郎・中山あおい・米澤千昌・吉田茂孝・八田幸恵・森本和寿『大阪教育大学紀要（総合教育科学）』72、pp. 279–304</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2023年3月</span>
+          </div>
+          <p class="pub-title">学校教育におけるファシリテーション：それは新しい「発見」か</p>
+          <p class="pub-citation">森本和寿『教育学研究論集』20</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2023年2月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">「子どもの論理」の現代的捉えなおし：授業分析を通した「正しい」誤解の形成過程に関する検討</p>
+          <p class="pub-citation">森本和寿・工藤健司『大阪教育大学紀要（総合教育科学）』71</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2022年3月</span>
+          </div>
+          <p class="pub-title">米国におけるライティング教育・研究のバックグラウンド：ライティング教師を取り巻く文化と制度</p>
+          <p class="pub-citation">森本和寿『教育学研究論集』19、pp. 78–87</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2022年2月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">ライティング教育における「ヴォイス」：高等教育における表現と省察に関する実践的検討</p>
+          <p class="pub-citation">森本和寿『大阪教育大学紀要（総合教育科学）』70、pp. 191–207</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年3月</span>
+          </div>
+          <p class="pub-title">ジョン・ハッティの研究成果と教育実践との関係を問う：「わかりやすいエビデンス」の陥穽</p>
+          <p class="pub-citation">石田智敬・森本和寿『教育方法の探究』(24)、pp. 39–56</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">米国ライティング教育における分析枠組みの批判的検討：ファルカーソンとバーリンの分類に着目して</p>
+          <p class="pub-citation">森本和寿『京都大学大学院教育学研究科紀要』(67)、pp. 123–136</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2020年3月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">米国大学初年次における表現主義に基づくライティング教育：ピーター・エルボウの理論と教科書の分析</p>
+          <p class="pub-citation">森本和寿『教育方法学研究』45</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2020年3月</span>
+          </div>
+          <p class="pub-title">新しいメディアにおけるリテラシー実践：米国におけるオンライン・コミュニティでの表現活動に着目して</p>
+          <p class="pub-citation">森本和寿『教育方法の探究』(23)、pp. 13–20</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2019年3月</span>
+          </div>
+          <p class="pub-title">パフォーマンス課題を用いた生活科実践の検討：カリキュラムのなかに「遊び」をどう位置づけるか</p>
+          <p class="pub-citation">森本和寿『教育方法の探究』(22)、pp. 37–44</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2019年3月</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">アメリカの作文教育における創造性の史的展開：19世紀末から20世紀初頭の議論に焦点を合わせて</p>
+          <p class="pub-citation">森本和寿『京都大学大学院教育学研究科紀要』(65)</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2018年3月</span>
+          </div>
+          <p class="pub-title">宮坂哲文の生活指導論に関する一考察：集団主義教育との関係性に注目して</p>
+          <p class="pub-citation">森本和寿『教育方法の探究』(21)、pp. 45–52</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2018年</span>
+          </div>
+          <p class="pub-title">アメリカの大学における作文教育：ピーター・エルボウの所論に焦点を合わせて</p>
+          <p class="pub-citation">森本和寿、京都大学</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2017年</span>
+            <span class="pub-referee">査読有り</span>
+          </div>
+          <p class="pub-title">友納友次郎の綴方教授論における「描写」と「自己信頼」：随意選題論争を手がかりとして</p>
+          <p class="pub-citation">森本和寿『関西教育学会研究紀要』(17)、pp. 1–16</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2016年</span>
+          </div>
+          <p class="pub-title">The Development of Composition Teaching Methods in Modern Japan.</p>
+          <p class="pub-citation">森本和寿『変動する社会における教育改革（京都大学大学院教育学研究科・北京師範大学教育学部学術交流活動2016報告書）』</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2015年</span>
+          </div>
+          <p class="pub-title">友納友次郎の綴方教授論に関する考察：随意選題論争を手がかりとして</p>
+          <p class="pub-citation">森本和寿、京都大学</p>
+        </li>
+      </ul>
+
+      <div class="pub-toggle-wrap">
+        <button type="button" class="btn-outline" id="toggle-pubs-btn" aria-expanded="false">
+          すべての論文を表示する（全20件）
+        </button>
+      </div>
+
+      <h3 class="pub-subhead">著書（書籍等出版物）</h3>
+      <ul class="pub-list" id="book-list">
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2025年12月</span>
+            <span class="pub-referee">単著</span>
+          </div>
+          <p class="pub-title">アメリカにおけるパーソナル・ライティングの展開：表現主義の理論と実践</p>
+          <p class="pub-citation">森本和寿、勁草書房（ISBN: 9784326251902）</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2025年4月</span>
+            <span class="pub-referee">編著</span>
+          </div>
+          <p class="pub-title">ライティング教育の可能性：アカデミックとパーソナルを架橋する</p>
+          <p class="pub-citation">松下佳代・川地亜弥子・森本和寿・石田智敬（編著）、勁草書房（担当：第1章「ライティング教育序説」、第2章「米国におけるアカデミック・ライティング教育」、第6章「米国におけるパーソナル・ライティング教育」、座談会1「『書ける』を問う」）</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2024年10月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">教育方法学辞典</p>
+          <p class="pub-citation">日本教育方法学会（編）、学文社（担当：いじめ、学級文集／ISBN: 9784762033810）</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2023年3月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">時代を拓いた教師たちⅢ：実践記録で紡ぐ戦前教育実践への扉</p>
+          <p class="pub-citation">川地亜弥子・田中耕治（編）、日本標準（担当：友納友次郎と系統的文章指導 pp. 39–50／ISBN: 9784820807360）</p>
+        </li>
+
+        <li class="pub-item">
+          <div class="pub-meta-row">
+            <span class="pub-year">2022年12月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">道徳教育の地図を描く：理論・制度・歴史から方法・実践まで</p>
+          <p class="pub-citation">岸本智典（編）、教育評論社（担当：第10章 道徳教育方法論史 pp. 228–248／ISBN: 9784866240688）</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年11月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">検証 日本の教育改革：激動の2010年代を振り返る</p>
+          <p class="pub-citation">南部広孝・京都大学大学院教育学研究科教育実践コラボレーション・センター、学事出版（担当：初等中等学校の教育課程改革：学習指導要領改訂とその後（第2章）／ISBN: 9784761927530）</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年7月</span>
+          </div>
+          <p class="pub-title">カリキュラム研究事典</p>
+          <p class="pub-citation">Craig Alan Kridel・西岡加名恵・藤本和久・石井英真・田中耕治、ミネルヴァ書房（ISBN: 9784623087549）</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年4月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">学力テスト改革を読み解く! 「確かな学力」を保障するパフォーマンス評価</p>
+          <p class="pub-citation">西岡加名恵・石井英真、明治図書（担当：「国語科における学力テスト分析と授業づくり：テスト学力を超えて」／ISBN: 9784182957185）</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2021年3月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">教育評価重要用語事典</p>
+          <p class="pub-citation">西岡加名恵・石井英真、明治図書出版（担当：学力格差，学力保障／ISBN: 9784186042313）</p>
+        </li>
+
+        <li class="pub-item is-hidden" data-extra="true">
+          <div class="pub-meta-row">
+            <span class="pub-year">2018年10月</span>
+            <span class="pub-referee">共著</span>
+          </div>
+          <p class="pub-title">Q&amp;Aでよくわかる! 「見方・考え方」を育てるパフォーマンス評価</p>
+          <p class="pub-citation">西岡加名恵・石井英真、明治図書（担当：第3章後半 ルーブリック pp. 54–65／ISBN: 4182779185）</p>
+        </li>
+      </ul>
+
+      <div class="pub-toggle-wrap">
+        <button type="button" class="btn-outline" id="toggle-books-btn" aria-expanded="false">
+          すべての著書を表示する（全10件）
+        </button>
+      </div>
+    </section>
+
+    <!-- 所属学会 -->
+    <section id="societies">
+      <div class="section-header">
+        <h2>所属学会</h2>
+        <span class="en-sub">Academic Societies</span>
+      </div>
+
+      <ul class="simple-list">
+        <li>関西教育学会</li>
+        <li>日本カリキュラム学会</li>
+        <li>日本教育方法学会</li>
+        <li>全国大学国語教育学会</li>
+        <li>教育目標・評価学会</li>
+        <li>日本教育学会</li>
+        <li>アメリカ教育史研究会</li>
+      </ul>
+    </section>
+
+    <!-- 外部リンク -->
+    <section id="links">
+      <div class="section-header">
+        <h2>外部リンク</h2>
+        <span class="en-sub">Links</span>
+      </div>
+
+      <div class="link-cards">
+        <a href="https://researchmap.jp/waju0122" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="link-card-title">researchmap &#8599;</span>
+          <span class="link-card-desc">研究者プロフィール・論文・著書・講演・社会貢献活動の一覧</span>
+        </a>
+
+        <!-- 他に外部リンクを追加する場合は、下のブロックのコメントを外してURLを書き換えてください
+        <a href="https://example.com/" target="_blank" rel="noopener noreferrer" class="link-card">
+          <span class="link-card-title">リンク名 &#8599;</span>
+          <span class="link-card-desc">説明文をここに記入</span>
+        </a>
+        -->
+      </div>
+    </section>
+
+    <!-- 連絡先・お問い合わせ -->
+    <section id="contact">
+      <div class="section-header">
+        <h2>連絡先・お問い合わせ</h2>
+        <span class="en-sub">Contact</span>
+      </div>
+
+      <div class="contact-box">
+        <p>
+          研究に関するお問い合わせは、以下のアドレスまでご連絡ください。2027年度以降、学校講演・校内研究・共同研究等、学外からのご依頼をお断りせざるを得ないことが増えます。恐れ入りますが、あらかじめご了承くださいませ。
+        </p>
+        <p>
+          <strong>E-mail：</strong>
+          <a href="mailto:waju0122@gmail.com" class="tel-display">waju0122@gmail.com</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 Kazuhisa Morimoto</span>
+      <a href="#top">ページ上部へ戻る &#8593;</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function setupToggle(btnId, listId, collapsedLabel, expandedLabel) {
+        const btn = document.getElementById(btnId);
+        const extraItems = document.querySelectorAll('#' + listId + ' [data-extra="true"]');
+        if (!btn || extraItems.length === 0) return;
+
+        let expanded = false;
+        btn.addEventListener('click', function () {
+          expanded = !expanded;
+          extraItems.forEach(function (item) {
+            item.classList.toggle('is-hidden', !expanded);
+          });
+          btn.setAttribute('aria-expanded', String(expanded));
+          btn.textContent = expanded ? expandedLabel : collapsedLabel;
+        });
+      }
+
+      setupToggle(
+        'toggle-books-btn',
+        'book-list',
+        'すべての著書を表示する（全10件）',
+        '表示件数を減らす（最新5件を表示）'
+      );
+      setupToggle(
+        'toggle-pubs-btn',
+        'pub-list',
+        'すべての論文を表示する（全20件）',
+        '表示件数を減らす（最新8件を表示）'
+      );
+    })();
+  </script>
+
+</body>
+</html>
